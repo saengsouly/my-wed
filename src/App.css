@@ -1,0 +1,15 @@
+
+.other-section {
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.other-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+/* src/index.css */
+body {
+  margin: 0;
+  /* ... โค้ดอื่นๆ ... */
+}

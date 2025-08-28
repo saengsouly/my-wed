@@ -1,0 +1,132 @@
+/* File: src/SignUpPage.css (ສະບັບອອກແບບ Theme ຫຼວງພະບາງ) */
+
+/* ---- 1. ພື້ນຫຼັງ ແລະ ການຕັ້ງຄ່າໜ້າຈໍ ---- */
+.signup-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Poppins', 'Noto Sans Lao', sans-serif; /* ໃຊ້ Poppins ເປັນຫຼັກ, Noto Sans Lao ສຳລັບພາສາລາວ */
+  
+  /* --- ພາບພື້ນຫຼັງ --- */
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), /* ເພີ່ມເງົາມືດເພື່ອໃຫ້ຟອມເດັ່ນ */
+    url(../assets/ngarm.jpg); /* ຮູບວັດຊຽງທອງ */
+  background-size: cover;
+  background-position: center;
+}
+
+/* ---- 2. Card ລົງທະບຽນ ---- */
+.signup-form-wrapper {
+  background-color:rgba(0, 0, 0, 0.3);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 500px;
+  border-top: 5px solid #D97706; /* ຂອບເທິງສີສົ້ມ-ຄຳ */
+}
+
+/* ---- 3. ຫົວຂໍ້ ແລະ ຂໍ້ຄວາມ ---- */
+.brand-title {
+  text-align: center;
+  font-size: 2.6rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.signup-form-wrapper h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 10px;
+}
+
+.signin-link {
+  text-align: center;
+  color: hsl(342, 16%, 84%);
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.signin-link a {
+  color: #dcd9d5; /* ສີສົ້ມ-ຄຳ */
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.signin-link a:hover {
+  color: #dbd7d3;
+}
+
+/* ---- 4. ແບບຟອມ (Inputs, Labels) ---- */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: hsl(0, 13%, 90%);
+}
+
+.required {
+  color: #e9e5df;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #f9fafb;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #b19a82;
+  box-shadow: 0 0 0 3px rgba(197, 192, 187, 0.2);
+}
+
+/* ---- 5. ປຸ່ມລົງທະບຽນ ---- */
+.signup-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #efeeed; /* ສີສົ້ມ-ຄຳ */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(217, 119, 6, 0.2);
+  margin-top: 10px;
+}
+
+.signup-btn:hover {
+  background-color: #B45309;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(217, 119, 6, 0.3);
+}
+
+/* ---- 6. ຂໍ້ຄວາມແຈ້ງເຕືອນ (Error) ---- */
+.error-message {
+  color: #991b1b;
+  background-color: #fee2e2;
+  border: 1px solid #fecaca;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 500;
+}

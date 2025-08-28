@@ -1,0 +1,11 @@
+/* src/index.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;500;700&family=Noto+Serif+Lao:wght@400;700&display=swap');
+
+body {
+  margin: 0; 
+  font-family: 'Noto Sans Lao', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #ffffff; 
+}

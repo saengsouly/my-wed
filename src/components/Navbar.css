@@ -1,0 +1,116 @@
+/* src/components/Navbar.css */
+
+/* === 1. Style ຫຼັກ (ສຳລັບຈໍໃຫຍ່) === */
+.navbar {
+  position: absolute; /* ປ່ຽນເປັນ absolute ເພື່ອໃຫ້ມັນລอยຢູ່ເທິງສຸດ */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 4%;
+  transition: background-color 0.3s ease; /* ເພີ່ມ transition ເພື່ອຄວາມສວຍງາມ */
+  background-color: transparent;
+  box-shadow: none;
+  border-bottom: none;     
+}
+
+/* --- ສ່ວນທີ່ແກ້ໄຂ --- */
+/* ລຶບ .nav-logo img ອອກ ແລະ ປ່ຽນເປັນສະໄຕລ໌ສຳລັບໂຕໜັງສື */
+.nav-logo {
+  font-size: 28px; /* ປັບຂະໜາດໂຕໜັງສືຕາມໃຈ */
+  font-weight: 700; /* ເຮັດໃຫ້ໂຕໜັງສືໜາຂຶ້ນ */
+  color: #e0e0e0; /* ໃຊ້ສີດຽວກັບເມນູ */
+  text-decoration: none;
+  letter-spacing: 2px; /* ເພີ່ມໄລຍະຫ່າງລະຫວ່າງໂຕອັກສອນ */
+}
+
+/* .nav-logo img {  <-- ລຶບບລັອກນີ້ອອກໄດ້ເລີຍ
+  filter: invert(48%) sepia(79%) saturate(2476%) hue-rotate(86deg) brightness(118%) contrast(119%);
+} */
+/* -------------------- */
+
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+.nav-link {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-icons {
+  display: flex;
+  align-items: center;
+}
+.icon-button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+/* === 2. Style ສໍາລັບເມນູມືຖື (ເຊື່ອງໄວ້ກ່ອນ) === */
+.mobile-menu-toggle { 
+  display: none; /* ເຊື່ອງປຸ່ມ Hamburger ໃນຈໍໃຫຍ່ */
+}
+
+.mobile-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: #1a2238;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  padding-top: 80px;
+  transform: translateX(-100%);
+  transition: transform 0.4s ease-in-out;
+  z-index: 999;
+}
+
+.mobile-menu.active {
+  transform: translateX(0);
+}
+
+.mobile-link {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 10px 0;
+}
+
+
+/* === 3. Responsive Logic ດ້ວຍ Media Query === */
+@media (max-width: 992px) {
+  /* ເຊື່ອງເມນູຫຼັກ ແລະ ໄອຄອນຄົ້ນຫາໃນຈໍນ້ອຍ */
+  .nav-menu, .desktop-search-icon {
+    display: none;
+  }
+  
+  /* ສະແດງປຸ່ມ Hamburger */
+  .mobile-menu-toggle {
+    display: flex;
+    z-index: 1100;
+  }
+
+  .navbar-right {
+    gap: 0;
+  }
+  
+}

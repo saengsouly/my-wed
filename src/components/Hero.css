@@ -1,0 +1,81 @@
+/* src/components/Hero.css */
+
+.hero-container {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  /* === ສ່ວນທີ່ປັບປຸງໃໝ່ === */
+  display: flex;
+  align-items: center; /* ຈັດເນື້ອຫາໄວ້ເຄິ່ງກາງແນວຕັ້ງ */
+  justify-content: left; /* ຈັດເນື້ອຫາໄວ້ເຄິ່ງກາງແນວນອນ */
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45); /* ເຮັດໃຫ້ພື້ນຫຼັງມືດລົງເລັກນ້ອຍ */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 20px;
+  
+  /* === ສ່ວນທີ່ປັບປຸງໃໝ່ === */
+  text-align: center; /* ຈັດຂໍ້ຄວາມທັງໝົດທີ່ຢູ່ໃນນີ້ໃຫ້ຢູ່ເຄິ່ງກາງ */
+}
+
+.hero-title {
+  font-family: 'Noto Serif Lao', serif; /* ໃຊ້ Font ສຳລັບຫົວຂໍ້ */
+  font-size: 2rem;
+  font-weight: 300;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.hero-subtitle {
+  font-family: 'Noto Sans Lao', sans-serif; /* ໃຊ້ Font ສຳລັບເນື້ອຫາ */
+  font-size: 1.3rem;
+  font-weight: 300;
+  margin-bottom: 40px;
+  max-width: 650px;
+  margin-left: auto; /* ສຳຄັນ! ເພື່ອໃຫ້ກ່ອງຂໍ້ຄວາມຢູ່ກາງ */
+  margin-right: auto; /* ສຳຄັນ! ເພື່ອໃຫ້ກ່ອງຂໍ້ຄວາມຢູ່ກາງ */
+}
+
+.hero-button {
+   background-color: rgba(0, 0, 0, 0.3);  /* ພື້ນຫຼັງສີດຳໂປ່ງໃສ 30% */
+  color: #ffffff;                         /* ໂຕໜັງສືສີຂາວ */
+  border: 1px solid #ffffff;              /* ເສັ້ນຂອບສີຂາວ ໜາ 1px */
+  padding: 12px 30px;                     /* ໄລຍະຫ່າງພາຍໃນປຸ່ມ (ເທິງ-ລຸ່ມ, ຊ້າຍ-ຂວາ) */
+  font-size: 16px;                        /* ຂະໜາດໂຕໜັງສື */
+  font-weight: 600;                       /* ຄວາມໜາຂອງໂຕໜັງສື */
+  text-transform: uppercase;              /* ເຮັດໃຫ້ເປັນໂຕພິມໃຫຍ່ທັງໝົດ */
+  letter-spacing: 1px;                    /* ໄລຍະຫ່າງລະຫວ່າງໂຕອັກສອນ */
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;  
+  margin: 10px;
+  border-radius: 1cap;
+}
+
+.hero-button:hover {
+background-color: #ffffff;              /* ປ່ຽນພື້ນຫຼັງເປັນສີຂາວ */
+  color: #000000;          
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.8rem;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+}
